@@ -1,0 +1,1 @@
+For starters you can post here and get acquainted. GOOD LUCK!!
